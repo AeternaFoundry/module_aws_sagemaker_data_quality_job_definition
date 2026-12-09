@@ -143,7 +143,7 @@ EOT
         v.data_quality_app_specification.post_analytics_processor_source_uri == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_app_specification.post_analytics_processor_source_uri))) && (length(v.data_quality_app_specification.post_analytics_processor_source_uri) >= 1 && length(v.data_quality_app_specification.post_analytics_processor_source_uri) <= 512))
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
@@ -151,7 +151,7 @@ EOT
         v.data_quality_app_specification.record_preprocessor_source_uri == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_app_specification.record_preprocessor_source_uri))) && (length(v.data_quality_app_specification.record_preprocessor_source_uri) >= 1 && length(v.data_quality_app_specification.record_preprocessor_source_uri) <= 512))
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
@@ -159,7 +159,7 @@ EOT
         v.data_quality_baseline_config == null || (v.data_quality_baseline_config.constraints_resource == null || (v.data_quality_baseline_config.constraints_resource.s3_uri == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_baseline_config.constraints_resource.s3_uri))) && (length(v.data_quality_baseline_config.constraints_resource.s3_uri) >= 1 && length(v.data_quality_baseline_config.constraints_resource.s3_uri) <= 512))))
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
@@ -167,7 +167,7 @@ EOT
         v.data_quality_baseline_config == null || (v.data_quality_baseline_config.statistics_resource == null || (v.data_quality_baseline_config.statistics_resource.s3_uri == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_baseline_config.statistics_resource.s3_uri))) && (length(v.data_quality_baseline_config.statistics_resource.s3_uri) >= 1 && length(v.data_quality_baseline_config.statistics_resource.s3_uri) <= 512))))
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
@@ -175,7 +175,7 @@ EOT
         v.data_quality_job_input.batch_transform_input == null || ((can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_job_input.batch_transform_input.data_captured_destination_s3_uri))) && (length(v.data_quality_job_input.batch_transform_input.data_captured_destination_s3_uri) >= 1 && length(v.data_quality_job_input.batch_transform_input.data_captured_destination_s3_uri) <= 512))
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
@@ -215,7 +215,7 @@ EOT
         (can(regex("^(https|s3)://([^/])/?(.*)$", v.data_quality_job_output_config.monitoring_outputs.s3_output.s3_uri))) && (length(v.data_quality_job_output_config.monitoring_outputs.s3_output.s3_uri) >= 1 && length(v.data_quality_job_output_config.monitoring_outputs.s3_output.s3_uri) <= 512)
       )
     ])
-    error_message = "all of: must be between 1 and 512 characters"
+    error_message = "all of: must match ^(https|s3)://([^/])/?(.*)$; must be between 1 and 512 characters"
   }
   validation {
     condition = alltrue([
